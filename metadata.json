@@ -1,0 +1,7 @@
+{
+  "name": "Ads Predia",
+  "description": "A modern micro-task earning platform for completing simple tasks, earning coins, and managing a digital wallet with referral benefits.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
